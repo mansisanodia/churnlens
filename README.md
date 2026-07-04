@@ -128,12 +128,3 @@ npm run build && npm run deploy
 
 ---
 
-## Resume bullet (truthful)
-
-> Built **ChurnLens**, an interactive churn-prediction web app: performed EDA on 7,043 IBM Telco customers (pandas), trained a logistic regression model in scikit-learn (ROC-AUC ~0.84, ~80% accuracy), and deployed the model coefficients to a React/TypeScript frontend for real-time in-browser predictions with feature-level explainability. **Stack:** Python, pandas, scikit-learn, React, TypeScript, Recharts, Vite.
-
----
-
-## License
-
-MIT
